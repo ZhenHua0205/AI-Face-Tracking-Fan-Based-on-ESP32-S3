@@ -66,8 +66,6 @@ If the face detection headers are missing, check the installed ESP32 core and co
    const char *password = "YOUR_PASSWORD";
    ```
 
-   Do not commit real Wi-Fi credentials to GitHub.
-
 4. Connect the hardware, verify the mechanical travel limits and motor directions, and upload the sketch.
 5. Open the Serial Monitor at 115200 baud and find the assigned IP address.
 6. Open that IP address in a browser connected to the same accessible local network.
